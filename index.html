@@ -200,21 +200,22 @@
   details > summary{
       font-size: large;
       text-align: center;
-      /* line-height: 3;   */
       color: gray;
       margin: 1em;
   }
-  details::details-content{
+  /* details::details-content{
       opacity: 0;
       transition:
             opacity 600ms,
             content-visibility 600ms allow-discrete;
-    }
+    } */
     
     details[open]::details-content{
+       border: solid;
+       border-color: lightgray; 
        padding: 1em;
        margin: 1em;
-       opacity: 1;
+       /* opacity: 1; */
     } 
       
     .Fashionistar2026 > summary{
@@ -222,12 +223,12 @@
         
     }
     
-    .Fashionistar2026[open]::details-content{
+    /* .Fashionistar2026[open]::details-content{
          border: solid;
          border-color: lightgray;
          padding: 1em;
          margin: 1em;
-    }
+    } */
         
   </style>  
   </head>
