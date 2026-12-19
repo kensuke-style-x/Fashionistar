@@ -7,7 +7,6 @@ Allow: /
 
 #Sitemap
 Sitemap: https://www.style-x.net/sitemap.xml
-Sitemap: https://www.style-x.net/sitemap-video.xml
 Sitemap: https://www.style-x.net/fashionistar/jp/sitemap.xml
 Sitemap: https://www.style-x.net/fashionistar/en/sitemap.xml
 Sitemap: https://www.style-x.net/fashionistar/ch-simplify/sitemap.xml
