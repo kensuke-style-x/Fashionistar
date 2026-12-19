@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  　　　　xmlns:image= "http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video= "http://www.google.com/schemas/sitemap-video/1.1">
 
   <url>
     <loc>https://www.style-x.net/fashionistar/jp/</loc>
     <lastmod>2026-12-19</lastmod> 
+    <image:image>
+      <image:loc>https://www.style-x.net/Star/Blugirl/onepiece.jpg</image:loc>
+    </image:image>
+    <video:video>
+       <video:thumbnail_loc>https://www.style-x.net/Star/IMG_0070.jpg</video:thumbnail_loc>
+       <video:title>ファッショニスター</video:title>
+       <video:description>スターに登録して、コーディネートやアイテムをシェアしてくださった方で、「ファッショニスター」に選ばれた方にプレゼント</video:description>
+       <video:content_loc>https://www.style-x.net/Star/Fashionistar Website Japanese.m4v</video:content_loc>
+       <video:duration>27</video:duration>
+     </video:video>
   </url>
 
   <url>
